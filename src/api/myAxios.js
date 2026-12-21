@@ -5,7 +5,7 @@ const myAxios = axios.create({
   baseURL: import.meta.env.VITE_API_SERVER_URL,
   
   headers: {
-    'Content-Type': 'appication/json',
+    'Content-Type': 'application/json',
   },
   // headers안의 Authorization 설정 관련 -> 민감한 정보들을 백과 프론트 사이에 전달여부를 정하는 속성
   // 크로스 도메인(서로 다른 도메인)에 요청을 보낼 때,
