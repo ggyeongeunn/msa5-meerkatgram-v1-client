@@ -3,7 +3,7 @@ import { ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import loginValidator from '../../utils/validator/domain/auth/loginValidator';
 import myAxios from '../../api/myAxios';
-import { useAuthStore } from '../../store/userAuthStore';
+import { useAuthStore } from '../../store/useAuthStore';
 import router from '../../router/router';
 
 const authStore = useAuthStore();   // authStore 가져오기
