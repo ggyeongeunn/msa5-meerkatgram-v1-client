@@ -1,6 +1,6 @@
 <script setup>
 import { RouterLink } from 'vue-router';
-import { useAuthStore } from '../store/userAuthStore';
+import { useAuthStore } from '../store/useAuthStore';
 
 
 const authStore = useAuthStore();

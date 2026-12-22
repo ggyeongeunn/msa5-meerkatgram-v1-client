@@ -4,7 +4,7 @@ import PostIndex from "../pages/posts/PostIndex.vue";
 import SignUp from "../pages/users/SignUp.vue";
 import Login from "../pages/auth/Login.vue";
 import PostShow from "../pages/posts/PostShow.vue";
-import { useAuthStore } from "../store/userAuthStore.js";
+import { useAuthStore } from "../store/useAuthStore.js";
 
 /**
  * 라우트의 접근 권한 정보 생성
